@@ -1,4 +1,8 @@
 Hifiasm Wiki
 - [Home](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Home-%5BHifiasm%5D)
+- [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BHifiasm%5D)
 
 Flye Wiki
+- Add later
+
+[Miscellaneous](https://github.com/HelloWorld7-beep/Wiki_Test_Variant_Calling/wiki/Miscellaneous)
