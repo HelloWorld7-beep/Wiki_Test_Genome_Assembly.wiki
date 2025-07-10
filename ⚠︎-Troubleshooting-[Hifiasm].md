@@ -9,4 +9,4 @@
 
 ## [5] Viewing & Cancelling Running Jobs:
 * Update button not working
-   * If you click the Update button and nothing happens on screen, this most likely means nothing has changed in terms of the jobs runs. For instance, if all the jobs are currently pending. While the jobs are actually running, the time column will change when you press the update button.
+   * If you click the Update button and nothing happens on screen, this most likely means nothing has changed in terms of the jobs runs. For instance, nothing changes if all the jobs are currently pending. Meanwhile, if the jobs are actually running, the time column will change when you press the update button.
