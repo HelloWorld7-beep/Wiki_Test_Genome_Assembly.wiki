@@ -11,5 +11,5 @@
 
 ## Resources
 - 🛈 [Miscellaneous](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%F0%9F%9B%88-Miscellaneous)
-- </> [Basic Linux Commands](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Basic-Linux-Commands)
+- </> [Basic Linux Commands](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/----Basic-Linux-Commands)
 - ‏𖦹 [Using OnDemand](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Using-OnDemand)
