@@ -10,6 +10,6 @@
 - Add later
 
 ## Resources
-- [Miscellaneous](https://github.com/HelloWorld7-beep/Wiki_Test_Variant_Calling/wiki/Miscellaneous)
-- [Basic Linux Commands](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Basic-Linux-Commands)
-- [Using OnDemand](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Using-OnDemand)
+- 🛈 [Miscellaneous](https://github.com/HelloWorld7-beep/Wiki_Test_Variant_Calling/wiki/Miscellaneous)
+- </> [Basic Linux Commands](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Basic-Linux-Commands)
+- ‏𖦹 [Using OnDemand](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Using-OnDemand)
