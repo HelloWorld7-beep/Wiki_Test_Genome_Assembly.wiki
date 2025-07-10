@@ -3,7 +3,7 @@
 
 ## Hifiasm Wiki
 - 🏠︎ [Home](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Home-%5BHifiasm%5D)
-- ☰ [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BHifiasm%5D)
+- ☰ [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%E2%98%B0-Instructions-%5BHifiasm%5D)
 - 🔍︎ [Pipeline Explanation](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Pipeline-Explanation-%5BHifiasm%5D)
 
 ## Flye Wiki
