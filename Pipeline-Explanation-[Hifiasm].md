@@ -398,6 +398,12 @@ This is the script that visualizes the contigs of the Hifiasm assembly using the
 └── testRun_9994.q20.CCS.fastq.gz_default.asm.bp.p_ctg.jpg
 ```
 
+# Bandage Visualizations
+
+Here are some two examples of the visualizations of the contigs from Bandage:
+![testRun_9994 q20 CCS fastq gz_default asm bp p_ctg](https://github.com/user-attachments/assets/c1b4376c-5e42-42f1-935b-d251e5e30e71)
+![gfa_testRun_9994 q20 CCS fastq gz_default asm bp p_utg](https://github.com/user-attachments/assets/cd854c18-f252-4ea9-99f8-aec6ad9007ee)
+
 
 
 
