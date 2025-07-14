@@ -1,3 +1,5 @@
+These are the instructions for using the Flye workflow. This workflow should be used if you have **Oxford Nanopore Reads**, otherwise use the Hifiasm workflow.
+
 # Table of Contents
 * [Getting Started](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BFlye%5D#getting-started)
 * Using the Console User Interface
@@ -45,3 +47,7 @@ Congrats! This user interface will take you through all of the steps of the work
 
 
 ***
+# Using the Console User Interface
+
+* a. Select the flye option
+![](https://github.com/user-attachments/assets/1a300011-adfb-4058-930c-3c44acb79028)
