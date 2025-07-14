@@ -8,7 +8,7 @@
 - ⚠︎ [Troubleshooting](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%E2%9A%A0%EF%B8%8E-Troubleshooting-%5BHifiasm%5D)
 
 ## Flye Wiki
-- Add later
+- 🏠︎ [Home](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Home-%5BFlye%5D)
 
 ## Resources
 - 🛈 [Miscellaneous](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%F0%9F%9B%88-Miscellaneous)
