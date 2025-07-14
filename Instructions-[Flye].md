@@ -1,5 +1,5 @@
 # Table of Contents
-* Getting Started
+* [Getting Started](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BFlye%5D#getting-started)
 * Using the Console User Interface
 * Retrieving the output
 
