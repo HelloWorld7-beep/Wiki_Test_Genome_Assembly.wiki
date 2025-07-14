@@ -57,16 +57,22 @@ Follow the steps below to set up and operate the workflow efficiently:
 
 **9. View or Cancel Running Jobs**
 - From the main menu, select **[View/Cancel Job Runs]**. This will take you to the "**[5] Viewing & Cancelling Running Jobs**" page. From there:
-  - Click **[Show the running jobs]** to display them.
-  - To cancel a job, copy the `run_id` (the number under "JOBID"), paste it into the input box, and press Enter. You should see a "Cancelled!" message.
-  - **Tip:** To copy/paste text in the CUI, hold Shift and drag to select, then use `Ctrl+C` to copy and `Ctrl+V` to paste.
+  - This is the page where you can see your jobs running, including the ID, name, time, etc.
+  - Click **Update** to update the screen. For instance if a job is currently running, you will see the TIME column change. If nothing changes, then your job must not yet be running, as the TIME will always change while it is running.
+  - Click any job to **CANCEL** it.
 
-**10. View Error and Log Files**
+**10. Viewing the Generated Output Files**
+- From the main menu, select **[View Output Files]**. This will take you to the "**[6] Show what output files are in the folders currently**" page. From there"
+  - Scroll down to see all the output folders that have been generated from each part in the pipeline.
+  - If there is not yet any output, there will be a "There is currently no output from this step. Please run the script." or "This output folder does not yet exist" message in place of the output.
+    - The reason behind the different messages is that some scripts generate the output folder. So either the output folder is empty, or it has not even been generated yet.
+  - This page is intended to be used to have an overview of which output has been generated, which parts have succeeded and which parts have not yet been done.
+  - ***NOTE: Changing the "curr_ID" config variable will change the paths, so make sure that the curr_ID in the config file is the one you currently want to see.
+
+**11. View Error and Log Files**
 - From the main menu, select **[View Error/Log Files]** to open the "**[6] Viewing Error & Output Logs**" page.
-  - Click **[Show the possible logs to view]** to list all available logs.
-  - Copy the number after `.e` or `.o` (e.g., `11960160` from `./scripts/logs/run_A.e11960160`).
-  - Enter this number in the `run_ID` input box and press Enter.
-  - Click **[Show the error log]** or **[Show the output log]** to view the corresponding log for that run.
+  - To view all the logs, scroll down.
+  - To view one log for a part, click the < ▼ > button next to that part and then select the log. If there are no logs yet, then a "There are no logs yet for Part _ " will show.
 
 ---
 
