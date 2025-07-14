@@ -39,7 +39,7 @@
 
   - **a.** Type `module load conda`
 
-  - **b.** Type `python CUI.py`
+  - **b.** Type `python CUI_merged.py`
 
 Congrats! This user interface will take you through all of the steps of the workflow. It is recommended to put the terminal to full screen when using the user interface.
 
