@@ -15,9 +15,6 @@ Therefore, this workflow allows scientists to run a workflow without needing to 
 │   ├── 0_setup
 │   │   ├── flye_config.sh
 │   │   ├── makeScripts.py
-│   │   ├── __pycache__
-│   │   │   ├── makeScripts.cpython-312.pyc
-│   │   │   └── runScripts.cpython-312.pyc
 │   │   └── runScripts.py
 │   ├── 1_quality
 │   │   ├── 1A_quality_raw.sh
@@ -26,65 +23,14 @@ Therefore, this workflow allows scientists to run a workflow without needing to 
 │   │   ├── 1C_quality_filtered.sh
 │   │   ├── 1_quality.sh
 │   │   ├── filtered_data
-│   │   │   ├── test_1
-│   │   │   └── test_2
-│   │   │       ├── test_2post_LengthvsQualityScatterPlot_kde.html
-│   │   │       ├── test_2post_LengthvsQualityScatterPlot_kde.png
-│   │   │       ├── test_2post_NanoPlot_20250617_1501.log
-│   │   │       ├── test_2post_NanoPlot-report.html
-│   │   │       ├── test_2post_NanoStats.txt
-│   │   │       ├── test_2post_Non_weightedHistogramReadlength.html
-│   │   │       ├── test_2post_Non_weightedHistogramReadlength.png
-│   │   │       ├── test_2post_Non_weightedLogTransformed_HistogramReadlength.html
-│   │   │       ├── test_2post_Non_weightedLogTransformed_HistogramReadlength.png
-│   │   │       ├── test_2post_WeightedHistogramReadlength.html
-│   │   │       ├── test_2post_WeightedHistogramReadlength.png
-│   │   │       ├── test_2post_WeightedLogTransformed_HistogramReadlength.html
-│   │   │       ├── test_2post_WeightedLogTransformed_HistogramReadlength.png
-│   │   │       ├── test_2post_Yield_By_Length.html
-│   │   │       └── test_2post_Yield_By_Length.png
 │   │   └── raw_data
-│   │       └── test_2
-│   │           ├── test_2LengthvsQualityScatterPlot_kde.html
-│   │           ├── test_2LengthvsQualityScatterPlot_kde.png
-│   │           ├── test_2NanoPlot_20250617_1233.log
-│   │           ├── test_2NanoPlot-report.html
-│   │           ├── test_2NanoStats.txt
-│   │           ├── test_2Non_weightedHistogramReadlength.html
-│   │           ├── test_2Non_weightedHistogramReadlength.png
-│   │           ├── test_2Non_weightedLogTransformed_HistogramReadlength.html
-│   │           ├── test_2Non_weightedLogTransformed_HistogramReadlength.png
-│   │           ├── test_2WeightedHistogramReadlength.html
-│   │           ├── test_2WeightedHistogramReadlength.png
-│   │           ├── test_2WeightedLogTransformed_HistogramReadlength.html
-│   │           ├── test_2WeightedLogTransformed_HistogramReadlength.png
-│   │           ├── test_2Yield_By_Length.html
-│   │           └── test_2Yield_By_Length.png
 │   ├── 2_assembly
 │   │   ├── 2_assembly.sh
-│   │   ├── assembly_run.e12040325
-│   │   ├── assembly_run.o12040325
-│   │   └── flye_output_test_2
-│   │       └── flye.log
 │   ├── 3_post_assembly
 │   │   ├── 3A_quast.sh
 │   │   ├── 3B_compleasm.sh
 │   │   ├── 3C_bandage.sh
 │   │   ├── 3_post_assembly.sh
-│   │   ├── bandage_output_test_2
-│   │   │   ├── bandageinfo.txt
-│   │   │   ├── bandage_visual_contigs.png
-│   │   │   └── bandage_visual_edges.png
-│   │   ├── compleasm_output_test_2
-│   │   │   └── summary.txt
-│   │   └── quast_output_test_2
-│   │       ├── quast.log
-│   │       ├── report.tex
-│   │       ├── report.tsv
-│   │       ├── report.txt
-│   │       ├── transposed_report.tex
-│   │       ├── transposed_report.tsv
-│   │       └── transposed_report.txt
 │   └── docs
 │       └── README.md
 ├── hifiasm
