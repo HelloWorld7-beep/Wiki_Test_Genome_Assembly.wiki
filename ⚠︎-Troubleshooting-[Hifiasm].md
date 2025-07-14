@@ -1,6 +1,9 @@
 
 # List of possible errors:
 
+## [2] Variable Configuration Menu:
+* This value is invalid. Please exit this page, come back and enter a correct value.
+   * This means that your input into the value for the variable is not possible. For instance, in the case of numerical variables please enter only numbers without spaces, letters, or other symbols. Also, symbols such as !@#$%... are not allows, only letters, numbers, dashes, periods, and underscores.
 ## [4] Run Batch Jobs:
 * ERROR: 'sbatch' command not found
    * Means that you need to ensure Slurm is installed and in your PATH.
