@@ -1,5 +1,5 @@
 # What is the purpose of the CUI?
-The Console User Interface (CUI) is implemented to help users of a workflow avoid command-line and coding while using the pipeline. 
+The Console User Interface (CUI) is implemented to help users of a workflow avoid command-line and coding while using the pipeline. This lowers the barrier of usage for non computer-science researchers.
 
 # Visual Walkthrough
 This is a walkthrough of the console user interface that's generated from the excel spreadsheet when you run `CUI_Make.py`.
