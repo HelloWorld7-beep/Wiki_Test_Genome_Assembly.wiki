@@ -37,9 +37,9 @@ _[Image showing the page for viewing the config.sh page, i.e. showing all the cu
 
 _[Image showing what happens after a user clicks on one button to run a batch job, as well as clicking on a help button]_
 
-**6. If the user selects "View/Cancel Job Runs", then they will be brought to a page of buttons with job information displayed on them, where they can press a button to cancel the respective job (equivalent of scancel command) or else click the `Update` button to update the running job information.** 
+**6. If the user selects "View/Cancel Job Runs", then they will be brought to a page of buttons with job information displayed on them, where they can press the [x] button to cancel the respective job (equivalent of scancel command) or else click the `Update` button to update the running job information.** 
 
-<img width="840" height="420" alt="image" src="https://github.com/user-attachments/assets/616a993a-42b9-4851-821e-76e39da8234e" />
+<img width="839" height="420" alt="image" src="https://github.com/user-attachments/assets/79f997ae-9e43-4ff7-81e9-045076031a26" />
 
 _[Image showing the page with example running jobs.]_
 
