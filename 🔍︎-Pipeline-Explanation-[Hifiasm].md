@@ -8,6 +8,10 @@ Here I will explain the purpose, as well as the input/output of each script.
 
 This is the script that runs the NanoPlot analysis of the raw data (whatever .fastq.gz file you put in the `/raw_data/{curr_ID}/` folder).
 
+**Tools**
+* biocontainers
+* nanoplot
+
 **Scripts:**
 * A_NanoPlot_raw.sh
 * batch_run_A.sh
@@ -48,6 +52,10 @@ This is the script that runs the NanoPlot analysis of the raw data (whatever .fa
 
 This is the script that filters the raw data (whatever .fastq.gz file you put in the `/raw_data/{curr_ID}/` folder) using the FiltLong tool.
 
+**Tools**
+* biocontainers
+* filtlong
+
 **Scripts:**
 * B_Filtlong_filt.sh
 * batch_run_B.sh
@@ -69,6 +77,10 @@ This is the script that filters the raw data (whatever .fastq.gz file you put in
 **Summary:**
 
 This is the script that runs the NanoPlot analysis of the filtered data (9994.q20.CCS.fastq-filtered.fastq in this example run-through).
+
+**Tools**
+* biocontainers
+* nanoplot
 
 **Scripts:**
 * C_NanoPlot_filt.sh
@@ -108,6 +120,10 @@ This is the script that runs the NanoPlot analysis of the filtered data (9994.q2
 **Summary:**
 
 This is the script that runs Hifiasm with the 'default' purge level. You may have noticed that this functionality is part of the 'D_E' scripts, and this is because `batch_run_D_E.sh` automatically chooses to run either Part D or Part E based on the user-chosen purge level.
+
+**Tools**
+* biocontainers
+* hifiasm
 
 **Scripts:**
 * D_HiFiasm_gen.sh
@@ -149,6 +165,10 @@ This is the script that runs Hifiasm with the 'default' purge level. You may hav
 **Summary:**
 
 This is the script that runs Hifiasm with purge levels 0-3. You may have noticed again that this functionality is part of the 'D_E' scripts, and this is because `batch_run_D_E.sh` automatically chooses to run either Part D or Part E based on the user-chosen purge level.
+
+**Tools**
+* biocontainers
+* hifiasm
 
 **Scripts:**
 * E_HiFiasm_purge.sh
@@ -192,6 +212,9 @@ This is the script that runs Hifiasm with purge levels 0-3. You may have noticed
 
 This is the script that uses the 'Awk' tool to extract sequences from the *_ctg.gfa files. These sequences will then be needed for steps G,H,I. 
 
+**Tools**
+* awk (standard Unix tool)
+
 **Scripts:**
 * F_Awk_extract.sh
 * batch_run_F.sh
@@ -232,6 +255,10 @@ This is the script that uses the 'Awk' tool to extract sequences from the *_ctg.
 
 This is the script that does an assessment using Quast of the Hifiasm assembly.
 
+**Tools**
+* biocontainers
+* quast
+
 **Scripts:**
 * G_Quast_assess.sh
 * batch_run_G.sh
@@ -261,6 +288,10 @@ This is the script that does an assessment using Quast of the Hifiasm assembly.
 **Summary:**
 
 This is the script that does an assessment using Compleasm of the Hifiasm assembly.
+
+**Tools**
+* biocontainers
+* compleasm
 
 **Scripts:**
 * H_Compleasm_assess.sh
@@ -370,6 +401,10 @@ This is the script that does an assessment using Compleasm of the Hifiasm assemb
 **Summary:**
 
 This is the script that visualizes the contigs of the Hifiasm assembly using the Bandage tool.
+
+**Tools**
+* biocontainers
+* bandage
 
 **Scripts:**
 * I_Bandage_image.sh
