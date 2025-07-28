@@ -132,7 +132,7 @@ There are multiple ways to get the output of each step. The first thing to note 
 
 For each step, you can find the associated output under the folder that matches the step. For example, the step 1A output which includes quality assessments of your raw reads will be located under the folder 1_quality. You will find the assessments inside the raw_data folder under a folder named after your workflow label as indicated by the ⭐s on the diagram.
 
-Below are steps for retrieving Step 1A's output using On Demand. More guided steps can be found 
+Below are steps for retrieving Step 1A's output using On Demand. More guided steps can be found [here](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%E2%80%8F%F0%96%A6%B9-Using-OnDemand#exporting-data).
 
        1. Select Files at the top from the On demand dashboard.
        2. Select the directory that you put the Genome Assembly workflow in. If you followed the previous instructions, this will be the Project directory.
