@@ -36,6 +36,20 @@ The workflow works by allowing the user to utilize the interface on the frontend
      │       │       └── 📁 filtered_data
      │       │               └── workflow_label
      │       │       │           ├── 📄 *filtered.fastq
+     │       │       │           ├── workflow_label_postLengthvsQualityScatterPlot_kde.png
+     │       │       │           ├── workflow_label_postNanoPlot_20250617_1233.log
+     │       │       │           ├── workflow_label_postNanoPlot-report.html
+     │       │       │           ├── workflow_label_postNanoStats.txt
+     │       │       │           ├── workflow_label_postNon_weightedHistogramReadlength.html
+     │       │       │           ├── workflow_label_postNon_weightedHistogramReadlength.png
+     │       │       │           ├── workflow_label_postNon_weightedLogTransformed_HistogramReadlength.html
+     │       │       │           ├── workflow_label_postNon_weightedLogTransformed_HistogramReadlength.png
+     │       │       │           ├── workflow_label_postWeightedHistogramReadlength.html
+     │       │       │           ├── workflow_label_postWeightedHistogramReadlength.png
+     │       │       │           ├── workflow_label_postWeightedLogTransformed_HistogramReadlength.html
+     │       │       │           ├── workflow_label_postWeightedLogTransformed_HistogramReadlength.png
+     │       │       │           ├── workflow_label_postYield_By_Length.html
+     │       │       │           └── workflow_label_postYield_By_Length.png
      │       ├── 📁 2_assembly
      │       │       ├── 📄 2_assembly.sh
      │       │       └── flye_output_workflow_label
@@ -129,3 +143,44 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Options:**  |Plot: Which kind of plot should be used for the quality assessments. <br />- kde <br />- dot<br /><br /> DPI: The dots per inch (DPI) for the resolution of the images produced for the quality assessments.
 |**Input:**    |The user's raw data in fastq format:<br /><br />*.fastq
 |**Output:**   |Various quality assessments:<br /><br />workflow_label_postLengthvsQualityScatterPlot_kde.html<br />workflow_label_postLengthvsQualityScatterPlot_kde.png<br />workflow_label_postNanoPlot_20250617_1233.log<br />workflow_labelpost_NanoPlot-report.html<br />workflow_label_postNanoStats.txt<br />workflow_label_postNon_weightedHistogramReadlength.html<br />workflow_label_postNon_weightedHistogramReadlength.png<br />workflow_label_postNon_weightedLogTransformed_HistogramReadlength.html<br />workflow_label_postNon_weightedLogTransformed_HistogramReadlength.png<br />workflow_label_postWeightedHistogramReadlength.html<br />workflow_label_postWeightedHistogramReadlength.png<br />workflow_label_postWeightedLogTransformed_HistogramReadlength.html<br />workflow_label_postWeightedLogTransformed_HistogramReadlength.png<br />workflow_label_postYield_By_Length.html<br />workflow_label_postYield_By_Length.png  
+
+## 2_assembly.sh
+|   |   |
+|---|---|
+|**Location:** |HPC-Genome-Assembly/flye/2_assembly|
+|**Function:** | Runs genome assembly on the user's filtered reads.|
+|**Tools:**    | Flye |
+|**Options:**  | None |
+|**Input:**    | The user's filtered data in fastq format:<br /><br />*-filtered.fastq |
+|**Output:**   | A folder containing all of the output from flye:<br /><br />|
+
+## 3A_quast.sh
+|   |   |
+|---|---|
+|**Location:** |HPC-Genome-Assembly/flye/3_post_assembly|
+|**Function:** | Runs quast to determine assembly contiguity of the assembled genome.|
+|**Tools:**    | Quast |
+|**Options:**  | None |
+|**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta |
+|**Output:**   | A folder containing assessments from quast:<br /><br />|
+
+## 3B_compleasm.sh
+|   |   |
+|---|---|
+|**Location:** |HPC-Genome-Assembly/flye/3_post_assembly|
+|**Function:** | Runs compleasm to determine the genome completeness.|
+|**Tools:**    | Compleasm |
+|**Options:**  | Lineage: The BUSCO lineage database |
+|**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta |
+|**Output:**   | A folder containing assessments from compleasm:<br /><br />|
+
+## 3C_bandage.sh
+|   |   |
+|---|---|
+|**Location:** |HPC-Genome-Assembly/flye/3_post_assembly|
+|**Function:** | Runs bandage to get visuals of the contigs and edges of the completed genome.|
+|**Tools:**    | Bandage |
+|**Options:**  | None |
+|**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta<br /><br />The user's gtf file |
+|**Output:**   | A folder containing all of the output from quast:<br /><br />|
+
