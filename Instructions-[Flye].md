@@ -73,3 +73,12 @@ We will call the following page containing the steps our main menu for the remai
 * c. Select the Submit button. If the information is invalid, an error message may appear. Otherwise, you will be taken back to the main menu.
 ![](https://github.com/user-attachments/assets/ecd73241-0c03-4f68-98c2-09847f43295e)
 
+* d. Place your fastq file into the folder named after your _workflow label_ located in 1_quality/raw_data/_workflow_label_/.
+
+
+***
+
+### 3. Going through the steps
+The following shows how a user can run the steps. Some steps allow you to edit options. Options that are required are indicated by a *. All steps allow you to 'run' the step, which sends a job to Anvil that performs the step.
+
+a. Select Step 1
