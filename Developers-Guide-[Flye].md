@@ -86,46 +86,22 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 ***
 
 ## 1A_quality_raw.sh
-**Location:** 
 
-      HPC-Genome-Assembly/flye/1_quality
+|   |   |
+|---|---|
+|**Location:** |HPC-Genome-Assembly/flye/1_quality|
+|**Function:** | Runs quality assessment reads of the user's raw reads.|
+|**Tools:**    | Nanoplot |
+|**Options:**  |Plot: Which kind of plot should be used for the quality assessment. <br />- kde <br />- dot<br /><br /> DPI: The dots per inch (DPI) for the resolution of the images produced for the quality assessment.
+|**Input:**    |The user's raw data in fastq format:<br /><br />*.fastq
+|**Output:**   |Various quality assessments:<br /><br />workflow_label_LengthvsQualityScatterPlot_kde.html<br />workflow_label_LengthvsQualityScatterPlot_kde.png<br />workflow_label_NanoPlot_20250617_1233.log<br />workflow_label_NanoPlot-report.html<br />workflow_label_NanoStats.txt<br />workflow_label_Non_weightedHistogramReadlength.html<br />workflow_label_Non_weightedHistogramReadlength.png<br />workflow_label_Non_weightedLogTransformed_HistogramReadlength.html<br />workflow_label_Non_weightedLogTransformed_HistogramReadlength.png<br />workflow_label_WeightedHistogramReadlength.html<br />workflow_label_WeightedHistogramReadlength.png<br />workflow_label_WeightedLogTransformed_HistogramReadlength.html<br />workflow_label_WeightedLogTransformed_HistogramReadlength.png<br />workflow_label_Yield_By_Length.html<br />workflow_label_Yield_By_Length.png  
 
-**Function:** 
-
-     Runs quality assessment reads of the user's raw reads.
-
-**Tools:**
-
-     Nanoplot
-
-**Options:**
-
-     Plot: A choice for which kind of plot should be used for the quality assessment.
-           - kde
-           - dot
-
-     DPI: A choice for the dots per inch (DPI) for the resolution of the images produced for the quality assessment.
-   
-**Input:**
-
-     1_quality/raw_data/workflow_label/*.fastq :  the user's raw data in fastq format
-
-**Output:**
-
-     1_quality/raw_data/workflow_label : html, png, txt, and log files of quality assessments
-
-                                         workflow_label_LengthvsQualityScatterPlot_kde.html
-                                         workflow_label_LengthvsQualityScatterPlot_kde.png
-                                         workflow_label_NanoPlot_20250617_1233.log
-                                         workflow_label_NanoPlot-report.html
-                                         workflow_label_NanoStats.txt
-                                         workflow_label_Non_weightedHistogramReadlength.html
-                                         workflow_label_Non_weightedHistogramReadlength.png
-                                         workflow_label_Non_weightedLogTransformed_HistogramReadlength.html
-                                         workflow_label_Non_weightedLogTransformed_HistogramReadlength.png
-                                         workflow_label_WeightedHistogramReadlength.html
-                                         workflow_label_WeightedHistogramReadlength.png
-                                         workflow_label_WeightedLogTransformed_HistogramReadlength.html
-                                         workflow_label_WeightedLogTransformed_HistogramReadlength.png
-                                         workflow_label_Yield_By_Length.html
-                                         workflow_label_Yield_By_Length.png  
+## 1B_quality_raw.sh
+|   |   |
+|---|---|
+|**Location:** |HPC-Genome-Assembly/flye/1_quality|
+|**Function:** | Runs quality assessment reads of the user's raw reads.|
+|**Tools:**    | Filtlong |
+|**Options:**  |Bases to retain: The number of bases to retain when filtering the raw reads. <br /><br />Percentage of reads to keep: The percentage of reads to keep when filtering. <br /><br />Minimum read length: The minimum length a read can have to be kept. Reads with a length below the minimum are thrown out.
+|**Input:**    | The user's raw data in fastq format:<br /><br />*.fastq |
+|**Output:**   | A fastq file of the reads after being filtered:<br /><br />*-filtered.fastq|
