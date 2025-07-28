@@ -96,7 +96,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Input:**    |The user's raw data in fastq format:<br /><br />*.fastq
 |**Output:**   |Various quality assessments:<br /><br />workflow_label_LengthvsQualityScatterPlot_kde.html<br />workflow_label_LengthvsQualityScatterPlot_kde.png<br />workflow_label_NanoPlot_20250617_1233.log<br />workflow_label_NanoPlot-report.html<br />workflow_label_NanoStats.txt<br />workflow_label_Non_weightedHistogramReadlength.html<br />workflow_label_Non_weightedHistogramReadlength.png<br />workflow_label_Non_weightedLogTransformed_HistogramReadlength.html<br />workflow_label_Non_weightedLogTransformed_HistogramReadlength.png<br />workflow_label_WeightedHistogramReadlength.html<br />workflow_label_WeightedHistogramReadlength.png<br />workflow_label_WeightedLogTransformed_HistogramReadlength.html<br />workflow_label_WeightedLogTransformed_HistogramReadlength.png<br />workflow_label_Yield_By_Length.html<br />workflow_label_Yield_By_Length.png  
 
-## 1B_quality_raw.sh
+## 1B_filtered.sh
 |   |   |
 |---|---|
 |**Location:** |HPC-Genome-Assembly/flye/1_quality|
@@ -105,3 +105,13 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Options:**  |Bases to retain: The number of bases to retain when filtering the raw reads. <br /><br />Percentage of reads to keep: The percentage of reads to keep when filtering. <br /><br />Minimum read length: The minimum length a read can have to be kept. Reads with a length below the minimum are thrown out.
 |**Input:**    | The user's raw data in fastq format:<br /><br />*.fastq |
 |**Output:**   | A fastq file of the reads after being filtered:<br /><br />*-filtered.fastq|
+
+## 1C_quality_filtered
+|   |   |
+|---|---|
+|**Location:** |HPC-Genome-Assembly/flye/1_quality|
+|**Function:** | Runs quality assessment reads of the user's filtered reads.|
+|**Tools:**    | Nanoplot |
+|**Options:**  |Plot: Which kind of plot should be used for the quality assessments. <br />- kde <br />- dot<br /><br /> DPI: The dots per inch (DPI) for the resolution of the images produced for the quality assessments.
+|**Input:**    |The user's raw data in fastq format:<br /><br />*.fastq
+|**Output:**   |Various quality assessments:<br /><br />workflow_label_postLengthvsQualityScatterPlot_kde.html<br />workflow_label_postLengthvsQualityScatterPlot_kde.png<br />workflow_label_postNanoPlot_20250617_1233.log<br />workflow_labelpost_NanoPlot-report.html<br />workflow_label_postNanoStats.txt<br />workflow_label_postNon_weightedHistogramReadlength.html<br />workflow_label_postNon_weightedHistogramReadlength.png<br />workflow_label_postNon_weightedLogTransformed_HistogramReadlength.html<br />workflow_label_postNon_weightedLogTransformed_HistogramReadlength.png<br />workflow_label_postWeightedHistogramReadlength.html<br />workflow_label_postWeightedHistogramReadlength.png<br />workflow_label_postWeightedLogTransformed_HistogramReadlength.html<br />workflow_label_postWeightedLogTransformed_HistogramReadlength.png<br />workflow_label_postYield_By_Length.html<br />workflow_label_postYield_By_Length.png  
