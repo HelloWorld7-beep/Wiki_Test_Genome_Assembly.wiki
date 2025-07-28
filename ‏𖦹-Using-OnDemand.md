@@ -4,7 +4,7 @@
 
 # Importing Data
 
-The following shows an example for importing data into a data workflow folder using on demand.
+The following shows an example for importing data into a data workflow folder using Open OnDemand.
 
 ***
 
@@ -23,14 +23,14 @@ The following shows an example for importing data into a data workflow folder us
 ***
 
 
-**3. Select the HPC-RNA-seq directory**
+**3. Select the HPC-Genome-Assembly directory**
 
-![image](https://github.com/user-attachments/assets/5fa72589-d8a4-452a-ba40-0245e8284707)
+![](https://github.com/user-attachments/assets/3fdea67b-f6a5-4d87-ab23-c8490bb5f470)
 
 
 ***
 
-**4. Select the data folder**
+**4. Navigate to the appropriate data folder as specified in the flye or hifiasm instructions**
 
 ![image](https://github.com/user-attachments/assets/0b18126c-e357-4ec8-a9e0-d91446d56374)
 
@@ -45,7 +45,7 @@ The following shows an example for importing data into a data workflow folder us
 
 **6. Select Upload**
 
-![image](https://github.com/user-attachments/assets/42d70598-02e7-4aea-9822-f02b8cebaa86)
+![](https://github.com/user-attachments/assets/ddb4408c-6ea1-4e0f-82eb-a999a15348b5)
 
 ***
 
@@ -58,7 +58,7 @@ The following shows an example for importing data into a data workflow folder us
 
 # Exporting Data
 
-The following shows an example for downloading the output from step 1 using on demand.
+The following shows an example for downloading the output for a step using Open OnDemand.
 
 Repeat steps 1 -3 from the Importing section above to get to the correct directory on on demand.
 
