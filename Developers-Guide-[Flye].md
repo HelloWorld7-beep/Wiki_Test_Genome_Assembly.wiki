@@ -64,7 +64,7 @@ The workflow works by allowing the user to utilize the interface on the frontend
 
 ## General Files
 * [CUI_merged.py](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Developers-Guide-%5BFlye%5D#cui_mergedpy)
-* flye_config.sh
+* [flye_config.sh](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Developers-Guide-%5BFlye%5D#flye_configsh)
 * makeScripts.py
 * runCommands.py
 
