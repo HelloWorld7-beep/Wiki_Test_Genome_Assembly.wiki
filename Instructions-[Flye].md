@@ -101,6 +101,9 @@ The following shows how a user can run the steps. Some steps allow you to edit o
 ![](https://github.com/user-attachments/assets/19457d57-6a70-4abf-9ff9-36d603914b08)
 
 
+***
 
+# Retrieving the output
+There are multiple ways to get the output of each step. The first thing to note is the basic file structure of the workflow:
 
 
