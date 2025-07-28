@@ -113,18 +113,19 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 **Output:**
 
      1_quality/raw_data/workflow_label : html, png, txt, and log files of quality assessments
-        workflow_label_LengthvsQualityScatterPlot_kde.html
-        workflow_label_LengthvsQualityScatterPlot_kde.png
-        workflow_label_NanoPlot_20250617_1233.log
-        workflow_label_NanoPlot-report.html
-        workflow_label_NanoStats.txt
-        workflow_label_Non_weightedHistogramReadlength.html
-        workflow_label_Non_weightedHistogramReadlength.png
-        workflow_label_Non_weightedLogTransformed_HistogramReadlength.html
-        workflow_label_Non_weightedLogTransformed_HistogramReadlength.png
-        workflow_label_WeightedHistogramReadlength.html
-        workflow_label_WeightedHistogramReadlength.png
-        workflow_label_WeightedLogTransformed_HistogramReadlength.html
-        workflow_label_WeightedLogTransformed_HistogramReadlength.png
-        workflow_label_Yield_By_Length.html
-        workflow_label_Yield_By_Length.png  
+
+                                         workflow_label_LengthvsQualityScatterPlot_kde.html
+                                         workflow_label_LengthvsQualityScatterPlot_kde.png
+                                         workflow_label_NanoPlot_20250617_1233.log
+                                         workflow_label_NanoPlot-report.html
+                                         workflow_label_NanoStats.txt
+                                         workflow_label_Non_weightedHistogramReadlength.html
+                                         workflow_label_Non_weightedHistogramReadlength.png
+                                         workflow_label_Non_weightedLogTransformed_HistogramReadlength.html
+                                         workflow_label_Non_weightedLogTransformed_HistogramReadlength.png
+                                         workflow_label_WeightedHistogramReadlength.html
+                                         workflow_label_WeightedHistogramReadlength.png
+                                         workflow_label_WeightedLogTransformed_HistogramReadlength.html
+                                         workflow_label_WeightedLogTransformed_HistogramReadlength.png
+                                         workflow_label_Yield_By_Length.html
+                                         workflow_label_Yield_By_Length.png  
