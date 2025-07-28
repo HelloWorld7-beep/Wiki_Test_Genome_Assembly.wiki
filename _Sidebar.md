@@ -16,4 +16,5 @@
 ## Resources
 - 🛈 [Miscellaneous](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%F0%9F%9B%88-Miscellaneous)
 - ‏𖦹 [Using OnDemand](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%E2%80%8F%F0%96%A6%B9-Using-OnDemand)
+- ⊞ [Modules, Tools, and Packages](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Modules,-Tools,-and-Packages)
 - 🗐 [Citations](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Citations)
