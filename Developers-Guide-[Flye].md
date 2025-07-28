@@ -86,14 +86,19 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 ***
 
 ## 1A_quality_raw.sh
-Location: HPC-Genome-Assembly/flye/1_quality
+**Location:** 
 
-Function: Runs quality assessment reads of the user's raw reads.
+      HPC-Genome-Assembly/flye/1_quality
 
-Tools:
+**Function:** 
+
+     Runs quality assessment reads of the user's raw reads.
+
+**Tools:**
+
      Nanoplot
 
-Options:
+**Options:**
 
      Plot: A choice for which kind of plot should be used for the quality assessment.
            - kde
@@ -101,15 +106,13 @@ Options:
 
      DPI: A choice for the dots per inch (DPI) for the resolution of the images produced for the quality assessment.
    
-Input:
+**Input:**
 
-| File | Description |
-|---|---|
-|1_quality/raw_data/workflow_label/*.fastq  | the user's raw data in fastq format|
+     1_quality/raw_data/workflow_label/*.fastq :  the user's raw data in fastq format
 
-Output:
+**Output:**
 
-     1_quality/raw_data/workflow_label
+     1_quality/raw_data/workflow_label : html, png, txt, and log files of quality assessments
         workflow_label_LengthvsQualityScatterPlot_kde.html
         workflow_label_LengthvsQualityScatterPlot_kde.png
         workflow_label_NanoPlot_20250617_1233.log
