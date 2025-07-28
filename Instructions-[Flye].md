@@ -21,7 +21,7 @@ These are the instructions for using the Flye workflow. This workflow should be 
 
     * If you would like to see what is in your project directory, type `ls`.
 
-    * To change to a subfolder in the project directory, type `cd` and the name of a directory that you see in `ls`. Additional commands can be found [here](https://github.com/HelloWorld7-beep/Wiki_Test_RNA_seq/wiki/Basic-Linux-Commands).
+    * To change to a subfolder in the project directory, type `cd` and the name of a directory that you see in `ls`. Additional commands can be found [here](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%F0%9F%9B%88-Miscellaneous#basic-linux-commands).
 
   - **c.** Once in your desired folder, you can now clone the repo. 
 
