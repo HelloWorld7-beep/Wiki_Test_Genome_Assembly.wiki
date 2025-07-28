@@ -106,4 +106,41 @@ The following shows how a user can run the steps. Some steps allow you to edit o
 # Retrieving the output
 There are multiple ways to get the output of each step. The first thing to note is the basic file structure of the workflow:
 
+       ├── 📄 CUI_merged.py
+       ├── 📁 flye
+       │       ├── 📁 0_setup
+       │       │       ├── 📄 flye_config.sh
+       │       │       ├── 📄 makeScripts.py
+       │       │       └── 📄 runCommands.py
+       │       ├── 📁 1_quality
+       │       │       ├── 📄 1A_quality_raw.sh
+       │       │       ├── 📄 1B_filtered.sh
+       │       │       ├── 📄 1C_quality_filtered.sh
+       │       │       ├── 📁 raw_data
+       │       │       │       └── ⭐workflow_label⭐
+       │       │       └── 📁 filtered_data
+       │       │               └── workflow_label
+       │       ├── 📁 2_assembly
+       │       │       ├── 📄 2_assembly.sh
+       │       │       └── flye_output_workflow_label
+       │       └── 📁 3_post_assembly
+       │               ├── 📄 3A_quast.sh
+       │               ├── 📄 3B_compleasm.sh
+       │               └── 📄 3C_bandage.sh
+       └── 📁 hifiasm
+               ├── ...
 
+For each step, you can find the associated output under the folder that matches the step. For example, the step 1A output which includes quality assessments of your raw reads will be located under the folder 1_quality. You will find the assessments inside the raw_data folder under a folder named after your workflow label as indicated by the ⭐s on the diagram.
+
+Below are steps for retrieving Step 1A's output using On Demand. More guided steps can be found 
+
+       1. Select Files at the top from the On demand dashboard.
+       2. Select the directory that you put the Genome Assembly workflow in. If you followed the previous instructions, this will be the Project directory.
+       3. Select the HPC-Genome_Assembly folder.
+       4. Select flye.
+       5. Select 1_quality.
+       6. Select raw_data.
+       7. Select the folder that matches your workflow label,  ex: fruit_fly
+       8. Select the three dots next to your desired file.
+       9. Select download
+      *For multiple files, select the checkbox next to each desired file and select download at the top of the page.
