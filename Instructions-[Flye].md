@@ -49,5 +49,27 @@ Congrats! This user interface will take you through all of the steps of the work
 ***
 # Using the Console User Interface
 
+### 1. Starting the Workflow
 * a. Select the flye option
 ![](https://github.com/user-attachments/assets/1a300011-adfb-4058-930c-3c44acb79028)
+
+
+***
+### 2. Setup the workflow
+
+We will call the following page containing the steps our main menu for the remainder of the instructions.
+
+* a. Select the Setup button
+![](https://github.com/user-attachments/assets/b589ce50-fa94-4e8d-b2b6-1c8f6fc00e6a)
+
+* b. Type in your username, a label for your workflow, the name of your fastq file, and the genome size of the sample. Optionally, you may type in your email to receive updates on jobs or your allocation id if you would like to use a different one than the default.
+    * Your **username** is in the format x-username. It is listed in the top right of onDemand.
+    * The **workflow label** will be used to create new folders to keep track of your data for this run of the workflow. For example, if you are using Drosophila Melanogaster data, then you might call your workflow label drosophila_melanogaster or fruit_fly.
+    * Put the name of your fastq file containing your **raw data** such as SRR13070625_Nanopore_sequencing_Drosophila_melanogaster.fastq.
+    * Put the **genome size** of the sample in millions of base pairs. For example, the genome size for Drosophila Melanogaster would be 180m.
+
+  ![](https://github.com/user-attachments/assets/45059b0a-1e50-4a3f-ae93-b4beacf8bb5f)
+
+* c. Select the Submit button. If the information is invalid, an error message may appear. Otherwise, you will be taken back to the main menu.
+![](https://github.com/user-attachments/assets/ecd73241-0c03-4f68-98c2-09847f43295e)
+
