@@ -19,6 +19,20 @@ The workflow works by allowing the user to utilize the interface on the frontend
      │       │       ├── 📁 raw_data
      │       │       │       └── workflow_label
      │       │       │           ├── 📄 *.fastq
+     │       │       │           │   ├── workflow_label_LengthvsQualityScatterPlot_kde.png
+     │       │       │           │   ├── workflow_label_NanoPlot_20250617_1233.log
+     │       │       │           │   ├── workflow_label_NanoPlot-report.html
+     │       │       │           │   ├── workflow_label_NanoStats.txt
+     │       │       │           │   ├── workflow_label_Non_weightedHistogramReadlength.html
+     │       │       │           │   ├── workflow_label_Non_weightedHistogramReadlength.png
+     │       │       │           │   ├── workflow_label_Non_weightedLogTransformed_HistogramReadlength.html
+     │       │       │           │   ├── workflow_label_Non_weightedLogTransformed_HistogramReadlength.png
+     │       │       │           │   ├── workflow_label_WeightedHistogramReadlength.html
+     │       │       │           │   ├── workflow_label_WeightedHistogramReadlength.png
+     │       │       │           │   ├── workflow_label_WeightedLogTransformed_HistogramReadlength.html
+     │       │       │           │   ├── workflow_label_WeightedLogTransformed_HistogramReadlength.png
+     │       │       │           │   ├── workflow_label_Yield_By_Length.html
+     │       │       │           │   └── workflow_label_Yield_By_Length.png
      │       │       └── 📁 filtered_data
      │       │               └── workflow_label
      │       │       │           ├── 📄 *filtered.fastq
