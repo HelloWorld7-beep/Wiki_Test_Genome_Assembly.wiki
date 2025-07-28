@@ -5,6 +5,32 @@ The workflow works by allowing the user to utilize the interface on the frontend
 
 # File Structure
 
+     ├── 📄 CUI_merged.py
+     ├── 📁 flye
+     │       ├── 📁 0_setup
+     │       │       ├── 📁 __pycache__
+     │       │       ├── 📄 flye_config.sh
+     │       │       ├── 📄 makeScripts.py
+     │       │       └── 📄 runCommands.py
+     │       ├── 📁 1_quality
+     │       │       ├── 📄 1A_quality_raw.sh
+     │       │       ├── 📄 1B_filtered.sh
+     │       │       ├── 📄 1C_quality_filtered.sh
+     │       │       ├── 📁 raw_data
+     │       │       │       └── workflow_label
+     │       │       │           ├── 📄 *.fastq
+     │       │       └── 📁 filtered_data
+     │       │               └── workflow_label
+     │       │       │           ├── 📄 *filtered.fastq
+     │       ├── 📁 2_assembly
+     │       │       ├── 📄 2_assembly.sh
+     │       │       └── flye_output_workflow_label
+     │       └── 📁 3_post_assembly
+     │               ├── 📄 3A_quast.sh
+     │               ├── 📄 3B_compleasm.sh
+     │               └── 📄 3C_bandage.sh
+     └── 📁 hifiasm
+             ├── ...
 
 # Files
 
@@ -13,3 +39,49 @@ The workflow works by allowing the user to utilize the interface on the frontend
 * flye_config.sh
 * makeScripts.py
 * runCommands.py
+
+## Step 1 Files
+* 1A_quality_raw.sh
+* 1B_filtered.sh
+* 1C_quality_filtered.sh
+
+## Step 2 Files
+* 2_assembly.sh
+
+## Step 3 Files
+* 3A_quast.sh
+* 3B_compleasm.sh
+* 3C_bandage.sh
+
+# File Explanation
+
+***
+
+## CUI_merged.py
+Location: HPC-Genome-Assembly
+
+Function: The python file that runs the console user interface. The user interface is created with Urwid.
+
+***
+
+## flye_config.sh
+Location: HPC-Genome-Assembly/flye/0_setup
+
+Function: Stores the variables for the workflow.
+
+***
+
+## makeScripts.py
+Location: HPC-Genome-Assembly/flye/0_setup
+
+Function: Writes the scripts into their appropriate directory.
+
+***
+
+## runCommands.py
+Location: HPC-Genome-Assembly/flye/0_setup
+
+Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkdir, and ls to assist the functionality in the interface. It also handles reading and writing to the config file.
+
+***
+
