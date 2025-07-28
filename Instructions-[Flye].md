@@ -74,6 +74,8 @@ We will call the following page containing the steps our main menu for the remai
 ![](https://github.com/user-attachments/assets/ecd73241-0c03-4f68-98c2-09847f43295e)
 
 * d. Place your fastq file into the folder named after your _workflow label_ located in 1_quality/raw_data/_workflow_label_/.
+  
+  Detailed instructions can be found [here](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/%E2%80%8F%F0%96%A6%B9-Using-OnDemand#importing-data).
 
 
 ***
@@ -81,4 +83,24 @@ We will call the following page containing the steps our main menu for the remai
 ### 3. Going through the steps
 The following shows how a user can run the steps. Some steps allow you to edit options. Options that are required are indicated by a *. All steps allow you to 'run' the step, which sends a job to Anvil that performs the step.
 
-a. Select Step 1
+* a. Select Step 1
+![](https://github.com/user-attachments/assets/dad6b470-ac37-4514-8c99-996af5ab6b92)
+
+* b. Select Step A (Raw Reads Quality Assessment)
+![](https://github.com/user-attachments/assets/259fc83e-b1a4-4f09-b2e7-9046d3a3d298)
+
+* c. You may fill in the information for running the step. If you don't fill an option out, the default value will be kept. If you want additional info about each option or want to know what the default values are, select the help button.
+![](https://github.com/user-attachments/assets/c63aa03b-6750-46e3-8f12-4a2f97552b86)
+
+* d. Select the run button. This will send your job with the options you selected to the job queue on Anvil.
+![](https://github.com/user-attachments/assets/4f7e798c-67ee-4da9-aa16-cb18be2b2541)
+![](https://github.com/user-attachments/assets/28f4ce7b-2c5f-4fdc-9171-27b19a81d381)
+
+* e. Select the View/Cancel jobs button and view your job
+![](https://github.com/user-attachments/assets/f68644a4-de2d-4ecd-b091-5359b482016d)
+![](https://github.com/user-attachments/assets/19457d57-6a70-4abf-9ff9-36d603914b08)
+
+
+
+
+
