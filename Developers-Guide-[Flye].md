@@ -106,7 +106,20 @@ Function: The python file that runs the console user interface. The user interfa
 ## flye_config.sh
 Location: HPC-Genome-Assembly/flye/0_setup
 
-Function: Stores the variables for the workflow.
+Function: Stores the variables for the workflow. This includes:
+* allocation id
+* email
+* username
+* workflow label
+* raw data name
+* genome size of the raw data species
+* data paths to the workflow folder (flye folder), raw data folder, raw data, and filtered data folder
+* plot type for nanoplot plots (dot or kde)
+* dpi for nanoplot plots
+* the bases to retain for filtering
+* the percentage of reads to keep for filtering
+* the minimum length for reads to be retained for filtering
+* the BUSCO lineage database to be used for checking genome completeness
 
 ***
 
