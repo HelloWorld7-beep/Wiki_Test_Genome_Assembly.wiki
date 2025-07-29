@@ -78,6 +78,9 @@ The workflow works by allowing the user to utilize the interface on the frontend
      │               │       ├── transposed_report.tsv
      │               │       └── transposed-report.txt
      │               ├── 📁 comleasm_output_workflow_label 
+     │               │       ├── 📁 lineage
+     │               │       ├── 📁 mb_downloads
+     │               │       ├── summary.txt
      └── 📁 hifiasm
              ├── ...
 
@@ -206,7 +209,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Compleasm |
 |**Options:**  | Lineage: The BUSCO lineage database |
 |**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta |
-|**Output:**   | A folder containing assessments from compleasm:<br /><br />|
+|**Output:**   | A folder containing assessments from compleasm:<br /><br />lineage<br />mb_downloads<br />summary.txt|
 
 ## 3C_bandage.sh
 |   |   |
