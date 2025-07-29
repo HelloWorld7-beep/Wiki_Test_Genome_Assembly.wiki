@@ -5,7 +5,7 @@ Errors that occur before running a job.
 | Error | Solution |
 | --- | --- |
 |-bash: python: command not found | Try module load conda or ml conda.|
-|sbatch: error: Batch job submission failed: Invalid qos specification| Check to make sure there is a valid allocation id in the flye config file.|
+|sbatch: error: Batch job submission failed: Invalid qos specification| Check to make sure there is a valid allocation id.|
 
 ### Job errors
 Errors that occur during setup or after running a job.
