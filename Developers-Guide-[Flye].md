@@ -215,6 +215,6 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Function:** | Runs bandage to get visuals of the contigs and edges of the completed genome.|
 |**Tools:**    | Bandage |
 |**Options:**  | None |
-|**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta<br /><br />The user's gtf file |
+|**Input:**    | The user's assembled genome file in fasta and gfa format:<br /><br />assembly.fasta<br />assembly-graph.gfa |
 |**Output:**   | A folder containing all of the output from bandage:<br /><br />|
 
