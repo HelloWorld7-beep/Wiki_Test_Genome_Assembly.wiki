@@ -67,7 +67,17 @@ The workflow works by allowing the user to utilize the interface on the frontend
      │       └── 📁 3_post_assembly
      │               ├── 📄 3A_quast.sh
      │               ├── 📄 3B_compleasm.sh
-     │               └── 📄 3C_bandage.sh
+     │               ├── 📄 3C_bandage.sh
+     │               ├── 📁 quast_output_workflow_label 
+     │               │       ├── basic_stats
+     │               │       ├── quast.log
+     │               │       ├── report.text
+     │               │       ├── report.tsv
+     │               │       ├── report.txt
+     │               │       ├── transposed_report.tex
+     │               │       ├── transposed_report.tsv
+     │               │       └── transposed-report.txt
+     │               ├── 📁 comleasm_output_workflow_label 
      └── 📁 hifiasm
              ├── ...
 
@@ -186,7 +196,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Quast |
 |**Options:**  | None |
 |**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta |
-|**Output:**   | A folder containing assessments from quast:<br /><br />|
+|**Output:**   | A folder containing all of the output from quast:<br /><br />basic_stats<br />quast.log<br />report.text<br />report.tsv<br />report.txt<br />transposed_report.tex<br />transposed_report.tsv<br />transposed-report.txt|
 
 ## 3B_compleasm.sh
 |   |   |
@@ -206,5 +216,5 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Bandage |
 |**Options:**  | None |
 |**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta<br /><br />The user's gtf file |
-|**Output:**   | A folder containing all of the output from quast:<br /><br />|
+|**Output:**   | A folder containing all of the output from bandage:<br /><br />|
 
