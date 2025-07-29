@@ -35,24 +35,35 @@ The workflow works by allowing the user to utilize the interface on the frontend
      │       │       │           └── workflow_label_Yield_By_Length.png
      │       │       └── 📁 filtered_data
      │       │               └── workflow_label
-     │       │       │           ├── 📄 *filtered.fastq
-     │       │       │           ├── workflow_label_postLengthvsQualityScatterPlot_kde.png
-     │       │       │           ├── workflow_label_postNanoPlot_20250617_1233.log
-     │       │       │           ├── workflow_label_postNanoPlot-report.html
-     │       │       │           ├── workflow_label_postNanoStats.txt
-     │       │       │           ├── workflow_label_postNon_weightedHistogramReadlength.html
-     │       │       │           ├── workflow_label_postNon_weightedHistogramReadlength.png
-     │       │       │           ├── workflow_label_postNon_weightedLogTransformed_HistogramReadlength.html
-     │       │       │           ├── workflow_label_postNon_weightedLogTransformed_HistogramReadlength.png
-     │       │       │           ├── workflow_label_postWeightedHistogramReadlength.html
-     │       │       │           ├── workflow_label_postWeightedHistogramReadlength.png
-     │       │       │           ├── workflow_label_postWeightedLogTransformed_HistogramReadlength.html
-     │       │       │           ├── workflow_label_postWeightedLogTransformed_HistogramReadlength.png
-     │       │       │           ├── workflow_label_postYield_By_Length.html
-     │       │       │           └── workflow_label_postYield_By_Length.png
+     │       │                   ├── 📄 *filtered.fastq
+     │       │                   ├── workflow_label_postLengthvsQualityScatterPlot_kde.png
+     │       │                   ├── workflow_label_postNanoPlot_20250617_1233.log
+     │       │                   ├── workflow_label_postNanoPlot-report.html
+     │       │                   ├── workflow_label_postNanoStats.txt
+     │       │                   ├── workflow_label_postNon_weightedHistogramReadlength.html
+     │       │                   ├── workflow_label_postNon_weightedHistogramReadlength.png
+     │       │                   ├── workflow_label_postNon_weightedLogTransformed_HistogramReadlength.html
+     │       │                   ├── workflow_label_postNon_weightedLogTransformed_HistogramReadlength.png
+     │       │                   ├── workflow_label_postWeightedHistogramReadlength.html
+     │       │                   ├── workflow_label_postWeightedHistogramReadlength.png
+     │       │                   ├── workflow_label_postWeightedLogTransformed_HistogramReadlength.html
+     │       │                   ├── workflow_label_postWeightedLogTransformed_HistogramReadlength.png
+     │       │                   ├── workflow_label_postYield_By_Length.html
+     │       │                   └── workflow_label_postYield_By_Length.png
      │       ├── 📁 2_assembly
      │       │       ├── 📄 2_assembly.sh
      │       │       └── flye_output_workflow_label
+     │       │           ├── 📁 00-assembly
+     │       │           ├── 📁 10-consensus
+     │       │           ├── 📁 20-repeat
+     │       │           ├── 📁 30-contigger
+     │       │           ├── 📁 40-polishing
+     │       │           ├── assembly.fasta
+     │       │           ├── assembly_graph.gfa
+     │       │           ├── assembly_graph.gv
+     │       │           ├── assembly_info.txt
+     │       │           ├── flye.log
+     │       │           └── params.json
      │       └── 📁 3_post_assembly
      │               ├── 📄 3A_quast.sh
      │               ├── 📄 3B_compleasm.sh
@@ -152,7 +163,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Flye |
 |**Options:**  | None |
 |**Input:**    | The user's filtered data in fastq format:<br /><br />*-filtered.fastq |
-|**Output:**   | A folder containing all of the output from flye:<br /><br />|
+|**Output:**   | A folder containing all of the output from flye:<br /><br />00-assembly<br />10-consensus<br />20-repeat<br />30-contigger<br />40-polishing<br />assembly.fasta<br />assembly_graph.gfa<br />assembly_graph.gv<br />assembly_info.txt<br />flye.log<br />params.json|
 
 ## 3A_quast.sh
 |   |   |
