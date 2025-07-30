@@ -62,7 +62,7 @@ We will call the following page containing the steps our main menu for the remai
 * a. Select the Setup button
 ![](https://github.com/user-attachments/assets/b589ce50-fa94-4e8d-b2b6-1c8f6fc00e6a)
 
-* b. Type in your username, a label for your workflow, the name of your fastq file, and the genome size of the sample. Optionally, you may type in your email to receive updates on jobs or your allocation id if you would like to use a different one than the default.
+* b. Fill in the required information. Optionally, you may type in your email to receive updates on jobs or your allocation id if you would like to use a different one than the default.
     * Your **username** is in the format x-username. It is listed in the top right of onDemand.
     * The **workflow label** will be used to create new folders to keep track of your data for this run of the workflow. For example, if you are using Drosophila Melanogaster data, then you might call your workflow label drosophila_melanogaster or fruit_fly.
     * Put the name of your fastq file containing your **raw data** such as SRR13070625_Nanopore_sequencing_Drosophila_melanogaster.fastq.
