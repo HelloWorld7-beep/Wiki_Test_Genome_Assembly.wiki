@@ -10,6 +10,7 @@
 
 ## Flye Wiki
 - 🏠︎ [Home](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Home-%5BFlye%5D)
+- 🗲 [Quick Start Guide](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Quick-Start-Guide)
 - ☰ [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BFlye%5D)
 - 🔍︎ [Developers Guide](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Developers-Guide-%5BFlye%5D)
 - ⚠︎ [Troubleshooting](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Troubleshooting-%5BFlye%5D)
