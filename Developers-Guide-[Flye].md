@@ -173,7 +173,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Filtlong |
 |**Options:**  |Bases to retain: The number of bases to retain when filtering the raw reads. <br /><br />Percentage of reads to keep: The percentage of reads to keep when filtering. <br /><br />Minimum read length: The minimum length a read can have to be kept. Reads with a length below the minimum are thrown out.
 |**Input:**    | The user's raw data in fastq format:<br /><br />*.fastq |
-|**Output:**   | A fastq file of the reads after being filtered:<br /><br />*-filtered.fastq|
+|**Output:**   | A fastq file of the reads after being filtered:<br /><br />*-filtered.fastq : filtered reads|
 
 ## 1C_quality_filtered
 |   |   |
@@ -193,7 +193,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Flye |
 |**Options:**  | None |
 |**Input:**    | The user's filtered data in fastq format:<br /><br />*-filtered.fastq |
-|**Output:**   | A folder containing all of the output from flye:<br /><br />00-assembly<br />10-consensus<br />20-repeat<br />30-contigger<br />40-polishing<br />assembly.fasta<br />assembly_graph.gfa<br />assembly_graph.gv<br />assembly_info.txt<br />flye.log<br />params.json|
+|**Output:**   | A folder containing all of the output from flye:<br /><br />00-assembly : draft assembly output<br />10-consensus : consensus refinement output<br />20-repeat : repeat graph construction and analysis output<br />30-contigger : final contig creation output<br />40-polishing : final polishing step for improving assembly quality output <br />assembly.fasta : final polished assembly sequence<br />assembly_graph.gfa : final polished assembly graph in GFA format<br />assembly_graph.gv : visualization of final assembly graph<br />assembly_info.txt : summary information about the assembly.<br />flye.log : Flye run log<br />params.json|
 
 ## 3A_quast.sh
 |   |   |
