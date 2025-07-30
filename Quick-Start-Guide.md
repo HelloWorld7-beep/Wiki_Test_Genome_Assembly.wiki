@@ -1,8 +1,8 @@
-Watch the Quick Start Guide:
+**Watch the Quick Start Guide:**
 
 [link]
 
-Summary:
+**Summary:**
 1. Clone the repo
 2. Start the workflow
 3. Setup the workflow
