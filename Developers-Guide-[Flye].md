@@ -81,6 +81,10 @@ The workflow works by allowing the user to utilize the interface on the frontend
      │               │       ├── 📁 lineage
      │               │       ├── 📁 mb_downloads
      │               │       ├── summary.txt
+     │               ├── 📁 bandage_output_workflow_label 
+     │               │       ├── bandage_visual_contigs.png
+     │               │       ├── bandage_visual_edges.png
+     │               │       ├── bandageinfo.txt
      └── 📁 hifiasm
              ├── ...
 
@@ -219,5 +223,5 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Bandage |
 |**Options:**  | None |
 |**Input:**    | The user's assembled genome file in fasta and gfa format:<br /><br />assembly.fasta<br />assembly-graph.gfa |
-|**Output:**   | A folder containing all of the output from bandage:<br /><br />|
+|**Output:**   | A folder containing all of the output from bandage:<br /><br />bandage_visual_contigs.png<br />bandage_visual_edges.png<br />bandageinfo.txt|
 
