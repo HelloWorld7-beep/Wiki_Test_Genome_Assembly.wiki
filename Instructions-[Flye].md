@@ -100,10 +100,12 @@ The following shows how a user can run the steps. Some steps allow you to edit o
 ![](https://github.com/user-attachments/assets/f68644a4-de2d-4ecd-b091-5359b482016d)
 ![](https://github.com/user-attachments/assets/19457d57-6a70-4abf-9ff9-36d603914b08)
 
-
+The job will disappear from the queue when completed or if canceled.
 ***
 
 # Retrieving the output
+If your job was successful then you may retrieve the output. Otherwise, check the error and output logs to identify the problem.
+
 There are multiple ways to get the output of each step. The first thing to note is the basic file structure of the workflow:
 
        ├── 📄 CUI_merged.py
