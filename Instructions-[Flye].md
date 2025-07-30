@@ -11,7 +11,7 @@ These are the instructions for using the Flye workflow. This workflow should be 
 
 ### 1. Clone the github repository
 
-  - **a.** Connect to Anvil through a terminal. If you don't have ssh keys setup, you can login to [Open On demand] (https://ondemand.anvil.rcac.purdue.edu/pun/sys/dashboard) and go to Clusters located at the top, then select Anvil Shell Access.
+  - **a.** Connect to Anvil through a terminal. If you don't have ssh keys setup, you can login to [Open On demand](https://ondemand.anvil.rcac.purdue.edu/pun/sys/dashboard) and go to Clusters located at the top, then select Anvil Shell Access.
    
     ![image](https://github.com/user-attachments/assets/035eb153-9228-475a-99ff-92e287a27b00)
 
