@@ -30,7 +30,7 @@ Follow the steps below to set up and operate the workflow efficiently:
    - **anvil_username**: Enter the username you use for SSH access to Anvil (e.g., `x-someusername`). Press Enter to receive a completion message. This will automatically fill in your Anvil allocation ID.
    - **my_ID**: If you want to specify a different allocation ID, enter it here.
    - **Other Variables**: Adjust the additional mandatory values on this page. For help, click the **[Help]** button next to each variable.
-- ***NOTE: For the input, you must follow format guidelines. In general symbols such as !@#$%... or spaces are not allows, only letters, numbers, dashes, periods, and underscores. If the variables is strictly numerical, please enter only numbers without spaces, letters, or other symbols.
+- ***NOTE: For the input, you must follow format guidelines. In general symbols such as !@#$%... or spaces are not allowed, only letters, numbers, dashes, periods, and underscores. If the variables is strictly numerical, please enter only numbers without spaces, letters, or other symbols.
 
 **5. Modify Other Script Variables (Optional)**
 - Click the **[Back]** button at the bottom to return to the "**[2] Variable Configuration Menu**".
