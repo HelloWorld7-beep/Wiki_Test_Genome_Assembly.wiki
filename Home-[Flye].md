@@ -1,4 +1,4 @@
-# Flye Overview
+# Flye Workflow Overview
 ### What is Flye?
 
 Flye is a de novo assembler that uses repeat graphs for sequencing reads such as PacBio Reads or Oxford Nanopore Reads. In this particular workflow template, you should choose the flye option if you have **Oxford Nanopore Technologies (ONT) Reads**. 
