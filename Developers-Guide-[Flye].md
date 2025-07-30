@@ -203,7 +203,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Quast |
 |**Options:**  | None |
 |**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta |
-|**Output:**   | A folder containing all of the output from quast:<br /><br />basic_stats<br />quast.log<br />report.text<br />report.tsv<br />report.txt<br />transposed_report.tex<br />transposed_report.tsv<br />transposed-report.txt|
+|**Output:**   | A folder containing all of the output from quast:<br /><br />basic_stats : an empty folder<br />quast.log : a log of when quast ran<br />report.tex : the report.txt file in tex format<br />report.tsv : the report.txt file in TSV format<br />report.txt : a statistics report on the final assembled genome including number of contigs, total length, N50, L50, etc.<br />transposed_report.tex : the transposed-report.txt file in tex format<br />transposed_report.tsv: the transposed-report.txt file in TSV format<br />transposed-report.txt: the transposed version of the report.txt file|
 
 ## 3B_compleasm.sh
 |   |   |
@@ -213,7 +213,7 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Compleasm |
 |**Options:**  | Lineage: The BUSCO lineage database |
 |**Input:**    | The user's assembled genome file in fasta format:<br /><br />assembly.fasta |
-|**Output:**   | A folder containing assessments from compleasm:<br /><br />lineage<br />mb_downloads<br />summary.txt|
+|**Output:**   | A folder containing assessments from compleasm:<br /><br />lineage : a folder containing the information for the lineage<br />mb_downloads: the downloads required to complete the assessment<br />summary.txt: a file containing the following statistics<br /><br /> - S (Single Copy Complete Genes): The BUSCO genes that can be entirely aligned in the assembly, with only one copy present.<br />- D (Duplicated Complete Genes): The BUSCO genes that can be completely aligned in the assembly, with more than one copy present.<br />- F (Fragmented Genes, subclass 1): The BUSCO genes which only a portion of the gene is present in the assembly, and the rest of the gene cannot be aligned.<br />- I (Fragmented Genes, subclass 2): The BUSCO genes in which a section of the gene aligns to one position in the assembly, while the remaining part aligns to another position.<br />- M (Missing Genes): The BUSCO genes with no alignment present in the assembly.|
 
 ## 3C_bandage.sh
 |   |   |
@@ -223,5 +223,5 @@ Function: Runs command-line commands like sbatch, squeue, scancel, userinfo, mkd
 |**Tools:**    | Bandage |
 |**Options:**  | None |
 |**Input:**    | The user's assembled genome file in fasta and gfa format:<br /><br />assembly.fasta<br />assembly-graph.gfa |
-|**Output:**   | A folder containing all of the output from bandage:<br /><br />bandage_visual_contigs.png<br />bandage_visual_edges.png<br />bandageinfo.txt|
+|**Output:**   | A folder containing all of the output from bandage:<br /><br />bandage_visual_contigs.png : an image showing the individual contigs<br />bandage_visual_edges.png : an image showing the edges<br />bandageinfo.txt : a summary file of the nodes and edges from the gfa file|
 
