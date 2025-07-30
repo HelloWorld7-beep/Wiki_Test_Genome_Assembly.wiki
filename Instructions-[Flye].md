@@ -3,7 +3,7 @@ These are the instructions for using the Flye workflow. This workflow should be 
 # Table of Contents
 * [Getting Started](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BFlye%5D#getting-started)
 * [Using the Console User Interface](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BFlye%5D#using-the-console-user-interface)
-* [Retrieving the output](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BFlye%5D#retrieving-the-output)
+* [Retrieving the Output](https://github.com/HelloWorld7-beep/Wiki_Test_Genome_Assembly/wiki/Instructions-%5BFlye%5D#retrieving-the-output)
 
 # Getting Started
 
