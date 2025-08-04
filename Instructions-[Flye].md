@@ -41,7 +41,7 @@ These are the instructions for using the Flye workflow. This workflow should be 
 
   - **a.** Type `module load conda`
 
-  - **b.** Type `python CUI_merged.py`
+  - **b.** Type `python CUI.py`
 
 Congrats! This user interface will take you through all of the steps of the workflow. It is recommended to put the terminal to full screen when using the user interface.
 
