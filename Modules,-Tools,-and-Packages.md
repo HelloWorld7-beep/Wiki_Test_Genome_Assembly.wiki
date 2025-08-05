@@ -1,7 +1,7 @@
 Below are the modules, tools, and packages used in the workflow along with their versions.
 
 ## Modules
-* Nanoplot, link to container: quay.io/biocontainers/nanoplot:1.44.1--pyhdfd78af_0
+* Nanoplot/1.44.1, link to container: https://biocontainers.pro/tools/nanoplot
 * Filtlong
 * Flye
 * Hifiasm
