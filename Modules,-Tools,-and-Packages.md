@@ -1,9 +1,9 @@
 Below are the modules, tools, and packages used in the workflow along with their versions.
 
 ## Modules
-* Nanoplot/1.44.1, link to container: https://biocontainers.pro/tools/nanoplot
-* Filtlong/0.2.1, link to container: https://biocontainers.pro/tools/filtlong
-* Flye
+* Nanoplot/1.44.1, link to container info: https://biocontainers.pro/tools/nanoplot
+* Filtlong/0.2.1, link to container info: https://biocontainers.pro/tools/filtlong
+* Flye/2.9.2, link to container info: https://biocontainers.pro/tools/flye
 * Hifiasm
 * Quast
 * Compleasm
