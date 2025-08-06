@@ -32,20 +32,20 @@ The following shows an example for importing data into a data workflow folder us
 
 **4. Navigate to the appropriate data folder as specified in the flye or hifiasm instructions**
 
-![image](https://github.com/user-attachments/assets/0b18126c-e357-4ec8-a9e0-d91446d56374)
+![image](https://github.com/user-attachments/assets/42aaac9e-b9d5-4610-8d0a-414556d280a4)
 
 ***
 
 
 **5. Select the workflow folder (the same name as your workflow label)**
 
-![image](https://github.com/user-attachments/assets/e0ffa425-d8f8-4a6e-8e3c-a093116ca5f5)
+![image](https://github.com/user-attachments/assets/93574197-9433-4ba7-9475-c8293e790cfc)
 
 ***
 
 **6. Select Upload**
 
-![](https://github.com/user-attachments/assets/ddb4408c-6ea1-4e0f-82eb-a999a15348b5)
+![](https://github.com/user-attachments/assets/e326ecc1-1d8d-4b23-b5e0-dc9016198153)
 
 ***
 
