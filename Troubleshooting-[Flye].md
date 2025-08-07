@@ -29,5 +29,5 @@ Errors that occur during setup or after running a job that may be seen in the er
 |[3A] ERROR! File not found (contigs): |Check to make sure files have been placed in the correct folder, your workflow label is correct, and you have run step 2|
 |[3B] [ERROR]?[failed to open/build the index... |Check to make sure files have been placed in the correct folder, your workflow label is correct, and you have run step 2|
 |[3C] Bandage error: file.. does not exist|Check to make sure files have been placed in the correct folder, your workflow label is correct, and you have run step 2|
-|slurmstepd: error: *** JOB ##### ON #### CANCELLED AT 2025-07-30T11:23:54 DUE TO TIME LIMIT *| Increase the amount of time under Edit Options for the step you are running and press submit.|
-|slurmstepd: error: Detected 1 oom_kill event in StepId=#######.batch. Some of the step tasks have been OOM Killed| Increase the number of tasks or use a wholenode node type instead of shared for the step you are running and press submit.|
+|[1 - 3] slurmstepd: error: *** JOB ##### ON #### CANCELLED AT 2025-07-30T11:23:54 DUE TO TIME LIMIT *| Increase the amount of time under Edit Options for the step you are running and press submit.|
+|[1 - 3] slurmstepd: error: Detected 1 oom_kill event in StepId=#######.batch. Some of the step tasks have been OOM Killed| Increase the number of tasks or use a wholenode node type instead of shared for the step you are running and press submit. For step 2, it is suggested to use a wholenode.|
