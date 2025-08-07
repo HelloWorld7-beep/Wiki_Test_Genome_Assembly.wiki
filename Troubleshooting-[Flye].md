@@ -22,7 +22,7 @@ Errors that occur when trying to run a job (when pressing the run button).
 Errors that occur during setup or after running a job that may be seen in the error logs.
 | Error | Solution |
 | --- | --- |
-| [0] Unable to get the allocation id or email with the username {}.| Make sure you typed in your ACCESS id correctly and re-enter it or manually type in your allocation or email. Additionally, if you are in a python environment, there can be issues automatically getting your id and email.
+| [0] Unable to get the allocation id or email with the username {}.| Make sure you typed in your ACCESS id correctly and re-enter it or manually type in your allocation or email. <br />If you are in a python environment, there can be issues automatically getting your id and email.
 | [1A] File provided doesn't exist or the path is incorrect:|Check to make sure files have been placed in the correct folder and that your workflow label is correct|
 | [1B] Error: cannot find file: |Check to make sure files have been placed in the correct folder and that your workflow label is correct|
 | [1C] Fatal: No reads found in input.| Check to make sure files have been placed in the correct folder, your workflow label is correct, and you have run step 1B|
