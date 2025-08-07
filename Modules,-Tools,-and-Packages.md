@@ -7,7 +7,7 @@ Below are the modules, tools, and packages used in the workflow along with their
 * Hifiasm
 * Quast/5.3.0, link to container info: https://biocontainers.pro/tools/quast
 * Compleasm/0.2.6, link to container info: https://biocontainers.pro/tools/compleasm
-* Bandage/0.8.1, link to container info: https://biocontainers.pro/tools/bandage
+* Bandage/0.9.0, link to container info: https://biocontainers.pro/tools/bandage
 
 ## Python Packages
 * python/3.12
