@@ -3,7 +3,7 @@ The following outlines possible fixes to errors.
 ***
 
 ### Command-line errors
-Errors that may occur in the command-line.
+Errors that may occur in the command-line (ex: trying to start the console user interface, changing directories)
 | Error | Solution |
 | --- | --- |
 |-bash: python: command not found | Try module load conda or ml conda.|
@@ -11,7 +11,7 @@ Errors that may occur in the command-line.
 ***
 
 ### Sbatch errors
-Errors that occur when trying to run a job.
+Errors that occur when trying to run a job (when pressing the run button).
 | Error | Solution |
 | --- | --- |
 |sbatch: error: Batch job submission failed: Invalid qos specification| Check to make sure there is a valid allocation id.|
